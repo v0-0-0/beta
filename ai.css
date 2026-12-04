@@ -53,8 +53,8 @@ button {
 /* SIDEBAR */
 
 .sidebar {
-  width: 270px;
-  min-width: 270px;
+  width: 200px;
+  min-width: 200px;
   background: var(--sidebar);
   border-right: 1px solid var(--border);
   display: flex;
