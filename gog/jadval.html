@@ -55,7 +55,7 @@
         <td>5</td>
     </tr>
     <tr>
-        <td class="v" rowspan="2">row</td>
+        <td class="vertical" rowspan="2">row</td>
         <td colspan="2">(col) birinchi</td>
         <td>ikkinchi</td>
     </tr>
@@ -73,6 +73,26 @@
 </body>
 </html>
 
-<style type="text/css" media="all">
+<style>
     
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: center;
+}
+
+.vertical {
+    width: 40px;
+    height: 100px;
+    padding: 0;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+}
+
 </style>
