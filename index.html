@@ -88,7 +88,149 @@ if (
 </script>
 </head><body>
 
-<div class="top"><div class="header"><b class="logotip">&#9776;</b><b class="logotip">Uralbek UZ</b><i class="rotate-text">beta</i></div></div><br><br>
+<div class="top"><div class="header"><b class="logotip">&#9776;</b><b class="logotip">Uralbek UZ</b><i class="rotate-text">beta</i></div></div><br><br><br
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Uralbek AI — sun'iy intellekt yordamchisi">
+
+  <title>Uralbek AI</title>
+
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="side-header">
+      <div class="brand">
+        <span class="brand-icon">✦</span>
+        <b>Uralbek AI</b>
+      </div>
+      <button class="icon-btn" id="closeSidebar">✕</button>
+    </div>
+
+    <button class="new-chat" id="newChat">
+      <span>＋</span> Yangi suhbat
+    </button>
+
+    <div class="history-title">SUHBATLAR TARIXI</div>
+    <div class="history" id="history"></div>
+
+    <div class="sidebar-bottom">
+      <button class="side-button" id="themeBtn">
+        ◐ <span>Rejimni almashtirish</span>
+      </button>
+      <div class="user-info">
+        <div class="avatar">U</div>
+        <div>
+          <b>Uralbek UZ</b>
+          <small>AI Assistant</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div class="top-left">
+        <button class="icon-btn" id="menuBtn">☰</button>
+        <b class="mobile-brand">Uralbek AI</b>
+      </div>
+
+      <div class="top-right">
+        <span class="status">
+          <i></i> AI interfeysi
+        </span>
+      </div>
+    </header>
+
+    <section class="chat-area" id="chatArea">
+
+      <div class="welcome" id="welcome">
+        <div class="welcome-icon">✦</div>
+
+        <h1>Assalomu alaykum!</h1>
+        <p>Men Uralbek AI. Sizga qanday yordam bera olaman?</p>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Ichki energiya nima?">
+            <span>⚛</span>
+            <b>Ilmiy bilimlar</b>
+            <small>Fan va ilmiy tushunchalar</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Matematikada integral nima?">
+            <span>∑</span>
+            <b>Matematika</b>
+            <small>Masalalar va formulalar</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Ushbu matnni ingliz tiliga tarjima qil: Assalomu alaykum">
+            <span>文</span>
+            <b>Tarjimon</b>
+            <small>Ko‘p tilli tarjimalar</small>
+          </button>
+
+          <button class="suggestion" data-prompt="HTML, CSS va JavaScript farqlarini tushuntir.">
+            <span>⌘</span>
+            <b>Dasturlash</b>
+            <small>Kod yozish va o‘rganish</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+    </section>
+
+    <footer class="composer-area">
+
+      <div class="composer">
+
+        <textarea
+          id="messageInput"
+          placeholder="Uralbek AI ga savolingizni yozing..."
+          rows="1"
+        ></textarea>
+
+        <div class="composer-bottom">
+          <span class="input-hint">Enter — yuborish · Shift + Enter — yangi qator</span>
+
+          <button id="sendBtn" class="send-btn" title="Yuborish">
+            ↑
+          </button>
+        </div>
+
+      </div>
+
+      <p class="disclaimer">
+        Uralbek AI xato qilishi mumkin. Muhim ma'lumotlarni tekshiring.
+      </p>
+
+    </footer>
+
+  </main>
+
+</div>
+
+<script src="ai.js"></script>
+</body>
+</html>
+>
+
+
+
+
+
+
+
+
 
 <style>
 .top{position:fixed;width:100%;z-index:1;background:#fff;box-shadow:0 4px 4px 0 rgba(0,0,0,0.12),0 4px 4px 0 rgba(0,0,0,0.20)}.header{display:flex;align-items:center;padding-top:6px;padding-left:16px;padding-right:22px;padding-bottom:5px}
