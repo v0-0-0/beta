@@ -39,3 +39,97 @@ body{margin:0}a{text-decoration:none}
 
 .top{position:fixed;width:100%;z-index:1;background:#fff;box-shadow:0 4px 4px 0 rgba(0,0,0,0.12),0 4px 4px 0 rgba(0,0,0,0.20)}.header{padding-top:6px;padding-left:22px;padding-bottom:5px;padding-right:22px}
 .logotip{padding-left:2px;font-size:26px;color:#02A4D3;font-family:"Oswald";font-weight:bold;-webkit-user-select:none;-ms-user-select:none;user-select:none}
+
+
+
+
+
+
+/* Sidebar */
+
+/* Menyu tugmasi */
+.menu-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1001;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  max-width: 85%;
+  height: 100dvh;
+  background: #fff;
+  z-index: 1003;
+
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+
+  overflow-y: auto;
+  visibility: hidden;
+}
+
+/* Ochiq holat */
+.sidebar.active {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+/* Orqa fon */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1002;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+}
+
+.overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Sidebar sarlavhasi */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Yopish tugmasi */
+.close-btn {
+  border: none;
+  background: transparent;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+/* Menyu havolalari */
+.sidebar-nav a {
+  display: block;
+  padding: 15px 20px;
+  color: #222;
+  text-decoration: none;
+}
+
+.sidebar-nav a:hover {
+  background: #eee;
+}
+
+/* Sahifa skrollini bloklash */
+body.sidebar-open {
+  overflow: hidden;
+}
