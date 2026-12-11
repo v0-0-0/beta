@@ -154,6 +154,32 @@ if (
 
 <script type="text/javascript" charset="utf-8">
     
+const menu = document.getElementById("sidebar");
+const overlay = document.getElementById("overlay");
+const btn = document.getElementById("menuBtn");
+const close = document.getElementById("closeBtn");
+
+function openMenu() {
+  menu.classList.add("active");
+  overlay.classList.add("active");
+}
+
+function closeMenu() {
+  menu.classList.remove("active");
+  overlay.classList.remove("active");
+}
+
+btn.addEventListener("click", () => {
+  menu.classList.contains("active") ? closeMenu() : openMenu();
+});
+
+close.addEventListener("click", closeMenu);
+overlay.addEventListener("click", closeMenu);
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeMenu();
+});
+
 </script>
 
 
